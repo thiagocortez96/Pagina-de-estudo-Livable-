@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="shortcut icon" href="Ícone.ico.png">
+        <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+        </style>
+         <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Livable | FALE CONOSCO</title>
+</head>
+<body>
+
+<!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="Home.html"><img src="Logo Completo.png" alt="Logo Livable"></a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title"><img src="Logo Mobile.png" alt=""></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+      
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 pe-3">
+          <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Fale Conosco.html">Fale Conosco</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item dropdown">
+             </li>
+        </ul>
+        
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Bairro">
+          <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+    </header>
+
+    <main>
+
+        <section class="py-5 bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <h2 class="text-center mb-4">Fale Conosco</h2>
+        <p class="text-center text-muted mb-4">Dúvidas, sugestões ou parcerias? Envie uma mensagem para nossa equipe.</p>
+        
+        <form class="p-4 border rounded shadow-sm">
+          <div class="mb-3">
+            <label class="form-label">Nome Completo</label>
+            <input type="text" class="form-control" placeholder="Seu nome" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control" placeholder="seu@email.com" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Assunto</label>
+            <select class="form-select">
+              <option>Dúvida Geral</option>
+              <option>Sugestão de Bairro</option>
+              <option>Parceria Comercial</option>
+              <option>Relatar Erro</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Mensagem</label>
+            <textarea class="form-control" rows="4" placeholder="Como podemos ajudar?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+<footer class="bg-dark text-light py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <h5 class="mb-3">Nossa Localização</h5>
+                <div class="ratio ratio-16x9"> 
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4546.19034774477!2d-46.328653264458474!3d-23.945985930691556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce0377ed5a95db%3A0xe53a91cd6e25d884!2sSENAI%20Santos!5e0!3m2!1spt-BR!2sbr!4v1773315901108!5m2!1spt-BR!2sbr" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 text-center">
+                <h5 class="mb-3">Livable</h5>
+                <ul class="list-unstyled">
+                    <li><a href="Home.html" class="text-secondary text-decoration-none">Home</a></li>
+                    <li><a href="Fale Conosco.html" class="text-secondary text-decoration-none">Fale Conosco</a></li>
+                    <li><a href="#" class="text-secondary text-decoration-none">Ranking de Bairros</a></li>
+                    <li><a href="#" class="text-secondary text-decoration-none">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <h5 class="mb-3">Contato</h5>
+                <p class="text-secondary mb-1">contato@livable.com.br</p>
+                <p class="text-secondary">(13) 99999-9999</p>
+                <div class="mt-3">
+                    <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="mt-5 mb-4 border-secondary">
+        
+        <div class="text-center text-secondary small">
+            <p>&copy; 2026 Livable. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+:root{
+    --corprincipal: #00d06c;
+    --corsecundaria: #017d40;
+    --branco: #fafcfb;
+}
+
+body {
+    padding-top: 70px; 
+}
+
+.banners{
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.banner1{
+    background-image: url(Cidade\ 1.png);
+}
+
+.banner2{
+    background-image: url(Cidade\ 2.png);
+}
+
+.banner3{
+    background-image: url(Cidade\ 3.png);
+}
+
+.bairros .card {
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.bairros .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.bairros .card-img-top {
+    height: 200px;
+    object-fit: cover; 
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    font-weight: bold;
+}
+
+.card {
+    width: 100% !important;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row; 
+    justify-content: flex-start; 
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    cursor: pointer;
+    font-size: 2rem;
+    color: #198754; 
+}
+
+.star-rating label i::before {
+    content: "\f586"; 
+}
+
+.star-rating label:hover i::before,
+.star-rating label:hover ~ label i::before, 
+.star-rating input:checked + label i::before,
+.star-rating input:checked ~ label i::before {
+    content: "\f588"; 
+}
+
+
+.carousel-caption {
+    bottom: 50%; 
+    transform: translateY(50%);
+    color: white !important;
+    text-shadow: 1px 1px 2px black;
+}
+
